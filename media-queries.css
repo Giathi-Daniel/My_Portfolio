@@ -108,7 +108,7 @@
     height: 300px;
   }
 
-    .contact-grid {
+  .contact-grid {
     grid-template-columns: 1fr;
     gap: 30px;
   }
