@@ -175,3 +175,71 @@ window.addEventListener("load", function () {
   if (form) form.reset();
 });
 
+// Load and Read More for the Labs section
+document.addEventListener("DOMContentLoaded", function () {
+    const challengeCards = document.querySelectorAll('.challenge-card');
+    const loadMoreBtn = document.getElementById('loadMoreBtn');
+
+    let isMobile = window.innerWidth <= 768;
+    let initialCount = isMobile ? 4 : 6;
+    let increment = isMobile ? 2 : 3;
+    let currentIndex = 0;
+
+    challengeCards.forEach(card => {
+        const img = card.querySelector('img');
+        if (img) img.setAttribute("loading", "lazy");
+        card.style.display = "none";
+    });
+
+    function showCards(count) {
+        for (let i = currentIndex; i < currentIndex + count && i < challengeCards.length; i++) {
+            challengeCards[i].classList.add('fade-in');
+            challengeCards[i].style.display = "block";
+        }
+        const scrollTarget = challengeCards[currentIndex];
+        currentIndex += count;
+        if (currentIndex >= challengeCards.length) {
+            loadMoreBtn.style.display = "none";
+        }
+        if (scrollTarget) {
+            setTimeout(() => {
+                scrollTarget.scrollIntoView({ behavior: "smooth", block: "start" });
+            }, 100);
+        }
+    }
+
+    showCards(initialCount);
+
+    loadMoreBtn.addEventListener("click", () => {
+        showCards(increment);
+    });
+
+    document.querySelectorAll(".challenge-content").forEach(content => {
+        const fullText = content.innerHTML;
+        if (content.scrollHeight > 160) {
+            content.classList.add("collapsed");
+            const readMoreBtn = document.createElement("span");
+            readMoreBtn.classList.add("read-more");
+            readMoreBtn.textContent = "Read More";
+            content.appendChild(readMoreBtn);
+            readMoreBtn.addEventListener("click", () => {
+                if (content.classList.contains("collapsed")) {
+                    content.classList.remove("collapsed");
+                    readMoreBtn.textContent = "Show Less";
+                } else {
+                    content.classList.add("collapsed");
+                    readMoreBtn.textContent = "Read More";
+                }
+            });
+        }
+    });
+
+    window.addEventListener("resize", () => {
+        let wasMobile = isMobile;
+        isMobile = window.innerWidth <= 768;
+        if (isMobile !== wasMobile) {
+            location.reload();
+        }
+    });
+});
+
