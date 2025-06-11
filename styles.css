@@ -1178,3 +1178,60 @@ footer {
   right: 20px;
   z-index: 1000;
 }
+
+/* Load More Button */
+.load-more-container {
+  text-align: center;
+  margin-top: 40px;
+}
+#loadMoreBtn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: var(--transition);
+}
+#loadMoreBtn:hover {
+  background-color: var(--accent-dark);
+  transform: scale(1.05);
+}
+
+/* Read More Toggle */
+.challenge-content.collapsed {
+  max-height: 160px;
+  overflow: hidden;
+  position: relative;
+}
+.challenge-content.collapsed::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 40px;
+  width: 100%;
+  background: linear-gradient(to top, var(--card-bg), transparent);
+}
+
+.read-more {
+  display: block;
+  margin-top: -10px;
+  text-align: right;
+  color: var(--accent);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Animation for newly visible cards */
+.challenge-card.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+  opacity: 0;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
