@@ -1,4 +1,12 @@
-# Welcome
+# Daniel Giathi — Portfolio
+
 ![preview](./images/preview.png)
 
-[Live DEMO](https://daniel-giathi.vercel.app/)
+**Live:** https://daniel-giathi.vercel.app/
+
+Static, dependency-free portfolio (HTML, CSS, vanilla JS). No third-party scripts; strict CSP and security headers are set in `vercel.json`.
+
+- `index.html` — content
+- `styles.css` — theme (change `--accent` in `:root` to re-brand)
+- `script.js` — navigation, project filter, reveal animations, Formspree contact form
+- `images/projects/` — project screenshots (WebP)

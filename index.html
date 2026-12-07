@@ -1,757 +1,695 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Giathi | Cybersecurity & Software Engineer</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
-    <!-- Media Queries -->
-    <link rel="stylesheet" href="media-queries.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action https://formspree.io; frame-src 'none'; object-src 'none'; base-uri 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <!-- FavIcons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
-    <link rel="manifest" href="images/site.webmanifest">
+  <title>Daniel Giathi | Software Engineer | Payments, APIs &amp; Secure Systems</title>
+  <meta name="description" content="Daniel Giathi is a Nairobi-based software engineer building M-PESA payment infrastructure, health-claims compliance tooling and multi-branch business platforms, with security designed in from the start.">
+  <meta name="author" content="Daniel Giathi">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#060b16">
+  <link rel="canonical" href="https://daniel-giathi.vercel.app/">
 
-    <link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-  integrity="sha512-pVJz4RrzBMTKN4XZbU7ncdM+bErS6sLo5dEogOZ1Qx9K1vJeJHO6W5UJ+5t7HiWDvGDEU7QZCDsS1k3QGkTg9g=="
-  crossorigin="anonymous"
-  referrerpolicy="no-referrer"
-/>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daniel Giathi | Software Engineer | Payments, APIs &amp; Secure Systems">
+  <meta property="og:description" content="M-PESA Daraja OpenAPI spec and SDKs, SHA claims pre-auditing, medicine-stock forecasting, POS and logistics platforms.">
+  <meta property="og:url" content="https://daniel-giathi.vercel.app/">
+  <meta property="og:site_name" content="Daniel Giathi">
+  <meta property="og:image" content="https://daniel-giathi.vercel.app/images/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daniel Giathi | Software Engineer">
+  <meta name="twitter:description" content="Payments infrastructure, compliance tooling and secure business platforms, built in Nairobi.">
+  <meta name="twitter:image" content="https://daniel-giathi.vercel.app/images/preview.png">
 
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="manifest" href="images/site.webmanifest">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Daniel Giathi",
+    "url": "https://daniel-giathi.vercel.app/",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "ByteGigs Labs", "url": "https://github.com/ByteGigs-Labs" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE" },
+    "sameAs": [
+      "https://github.com/Giathi-Daniel",
+      "https://linkedin.com/in/giathi-daniel",
+      "https://medium.com/@giathidaniel252"
+    ],
+    "knowsAbout": ["M-PESA Daraja API", "OpenAPI", "TypeScript", "Node.js", "Python", "Django", "Laravel", "React", "Next.js", "Application Security"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Particles Background -->
-    <div id="particles-js"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Header & Navigation -->
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">
-                    <i class="fas fa-user-secret"></i>
-                    <span>Daniel Ndung'u</span>
-                </div>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#resume">Resume</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#challenges">Challenges</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <div class="hamburger">
-                    <i class="fas fa-bars"></i>
-                </div>
-            </nav>
-        </div>
-    </header>
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#top" class="logo" aria-label="Daniel Giathi, back to top">giathi.dev</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="hamburger"></span>
+      </button>
+      <div class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/Giathi-Daniel" target="_blank" rel="noopener noreferrer" class="nav__cta">
+          <i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span>
+        </a>
+      </div>
+    </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Hi, I'm <span>Daniel Giathi</span><br>Software Engineer (Frontend Focus) | React.js | Full-Stack MERN Developer | Advocating for Secure Web Solutions</h1>
-                    <p>
-                        I specialize in building secure, scalable web applications with a 
-                        strong emphasis on frontend excellence using React.js and the MERN stack. 
-                        My passion for cybersecurity drives me to integrate ethical hacking and web 
-                        security best practices, ensuring resilient and user-friendly digital experiences.
-                    </p>
-                    <div class="hero-btns">
-                        <a href="#contact" class="btn">Get In Touch</a>
-                        <a href="#projects" class="btn btn-outline">View My Work</a>
-                    </div>
-                </div>
-                <div class="hero-img">
-                    <img src="./images/profile.jpeg" alt="Profile Photo" class="profile-img">
-                </div>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow"><span class="pulse" aria-hidden="true"></span>Available for contracts &amp; full-time roles</p>
+          <p class="hero__greeting">Jambo, I'm <strong>Daniel Giathi</strong>.</p>
+          <h1 class="hero__title">I build payment, health and business systems that hold up in production.</h1>
+          <p class="hero__subtitle" aria-live="polite"><span id="roleText">Payments &amp; API Engineer</span><span class="typing-cursor" aria-hidden="true">|</span></p>
+          <p class="hero__description">
+            Software engineer in Nairobi. I wrote the verified OpenAPI spec and five client SDKs for Safaricom's
+            M-PESA Daraja API, built a glass-box SHA claims pre-auditor for Kenyan hospitals, and ship multi-branch
+            POS and logistics platforms that real businesses run on, with security designed in rather than bolted on.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Explore Selected Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#contact" class="btn btn--secondary">Start a Conversation</a>
+          </div>
+          <div class="hero__meta">
+            <div class="hero__meta-item">
+              <span class="hero__meta-number">5</span>
+              <span class="hero__meta-label">Daraja SDKs shipped<br>TS · Python · PHP · Kotlin · Swift</span>
             </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-number">12</span>
+              <span class="hero__meta-label">Production-grade systems<br>&amp; open-source tools</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-number">Nightly</span>
+              <span class="hero__meta-label">Contract tests against<br>the live Daraja sandbox</span>
+            </div>
+          </div>
+          <div class="hero__socials">
+            <a href="https://github.com/Giathi-Daniel" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hero__social"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/giathi-daniel" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hero__social"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/ByteGigs-Labs" target="_blank" rel="noopener noreferrer" aria-label="ByteGigs Labs on GitHub" class="hero__social"><i class="fa-solid fa-flask"></i></a>
+            <a href="https://medium.com/@giathidaniel252" target="_blank" rel="noopener noreferrer" aria-label="Medium" class="hero__social"><i class="fa-brands fa-medium"></i></a>
+          </div>
         </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal__bar"><span></span><span></span><span></span><em>stk-push.ts</em></div>
+<pre class="terminal__body"><code><span class="c">// unsigned callbacks are a hint, not proof</span>
+<span class="k">const</span> result = <span class="f">parseStkCallback</span>(req.body);
+<span class="k">if</span> (!result) <span class="k">return</span>;
+
+<span class="k">const</span> confirmed = <span class="k">await</span> daraja.<span class="f">stkQuery</span>({
+  checkoutRequestId: result.checkoutRequestId,
+});
+
+<span class="k">if</span> (confirmed.state === <span class="s">"paid"</span>) {
+  <span class="k">await</span> <span class="f">markOrderPaid</span>(result.receipt);
+}</code></pre>
+            <div class="terminal__status"><i class="fa-solid fa-circle-check"></i> spec verified against sandbox · 0 drift</div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Resume Section -->
-    <section id="resume" class="resume">
-        <div class="container">
-            <div class="section-title">
-                <h2>Professional Journey</h2>
-                <div class="title-decoration">
-                    <span class="line"></span>
-                    <span class="dot"></span>
-                    <span class="line"></span>
-                </div>
-            </div>
-            <div class="section-subtitle">
-                <p>My path through education, career, and acquired expertise</p>
-            </div>
-            
-            <div class="resume-accordion">
-                <!-- Education Panel -->
-                <div class="resume-panel">
-                    <div class="panel-header">
-                        <div class="header-icon">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <h3>Education</h3>
-                        <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
-                    </div>
-                    <div class="panel-content">
-                        <div class="experience-card">
-                            <div class="experience-dot"></div>
-                            <div class="experience-content">
-                                <div class="experience-date">2022 - 2025</div>
-                                <h4>BSc. Information Technology</h4>
-                                <div class="experience-org">Zetech University</div>
-                                <p class="experience-desc">Focused on software engineering, web development, and networking</p>
-                                <div class="experience-tags">
-                                    <span>Web Development</span>
-                                    <span>Cybersecurity</span>
-                                    <span>Database Management</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="experience-card">
-                            <div class="experience-dot"></div>
-                            <div class="experience-content">
-                                <div class="experience-date">2024</div>
-                                <h4>Software Engineer</h4>
-                                <div class="experience-org">Power Learn Project</div>
-                                <p class="experience-desc">Designed and delivered mobile applications using modern frameworks, managed project lifecycles, and implemented scalable solutions with Python and Agile methodologies.</p>
-                                <div class="experience-tags">
-                                    <span>Mobile Development</span>
-                                    <span>Project Management</span>
-                                    <span>Python Programming</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-                
-                <!-- Experience Panel -->
-                <div class="resume-panel">
-                    <div class="panel-header">
-                        <div class="header-icon">
-                            <i class="fas fa-briefcase"></i>
-                        </div>
-                        <h3>Experience</h3>
-                        <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
-                    </div>
-                    <div class="panel-content">
-                        <div class="experience-card">
-                            <div class="experience-dot"></div>
-                            <div class="experience-content">
-                                <div class="experience-date">Jun 2024 – Aug 2024</div>
-                                <h4>Web Development Intern</h4>
-                                <div class="experience-org">Extion-Infotech</div>
-                                <p class="experience-desc">Worked on projects such as a quiz app, an eCommerce platform, and updates to a personal portfolio. Gained full-stack experience integrating frontend and backend components.</p>
-                                <div class="experience-tags">
-                                    <span>React.js</span>
-                                    <span>Node.js</span>
-                                    <span>MongoDB</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="experience-card">
-                            <div class="experience-dot"></div>
-                            <div class="experience-content">
-                                <div class="experience-date">April - Jun 2024</div>
-                                <h4>Web Development Intern</h4>
-                                <div class="experience-org">CODSOFT</div>
-                                <p class="experience-desc">Built frontend components for landing pages, a portfolio site, and a calculator app. Focused on clean UI design and performance optimization.</p>
-                                <div class="experience-tags">
-                                    <span>HTML/CSS</span>
-                                    <span>JavaScript</span>
-                                    <span>Responsive Design</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="experience-card">
-                            <div class="experience-dot"></div>
-                            <div class="experience-content">
-                                <div class="experience-date">2023 – 2025</div>
-                                <h4>Freelance & Personal Projects</h4>
-                                <div class="experience-org">Self-Initiated</div>
-                                <p class="experience-desc">
-                                    Developed full-stack applications including:
-                                    <br>• An online pizza shop with user authentication and cart integration (Firebase).
-                                    <br>• AgroHub – an eCommerce platform connecting farmers and buyers.
-                                    <br>• A loan app offering school, business, and car loan management.
-                                    <br>• SereneSphere – a mental health support platform connecting users with counselors.
-                                    <br>• <strong>Email Spam Detector:</strong> Built a real-time email spam detection system with analytics using machine learning. The project included data cleaning and preprocessing, model training, REST API development, and a frontend dashboard to visualize prediction results and system performance.
-                                </p>
-                                <div class="experience-tags">
-                                    <span>MERN Stack</span>
-                                    <span>Firebase</span>
-                                    <span>Machine Learning</span>
-                                    <span>Data Preprocessing</span>
-                                    <span>REST APIs</span>
-                                    <span>Data Visualization</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Skills Panel -->
-                <div class="resume-panel">
-                    <div class="panel-header">
-                        <div class="header-icon">
-                        <i class="fas fa-tools"></i>
-                        </div>
-                        <h3>Skills & Certifications</h3>
-                        <span class="toggle-icon"><i class="fas fa-chevron-down"></i></span>
-                    </div>
-
-                    <div class="panel-content">
-                        <!-- Filter Buttons -->
-                        <div class="skills-filter">
-                        <button class="filter-btn active" data-filter="technical">Technical Skills</button>
-                        <button class="filter-btn" data-filter="cybersecurity">Cybersecurity & Tools</button>
-                        <button class="filter-btn" data-filter="softskills">Soft Skills</button>
-                        </div>
-
-                        <div class="skills-grid">
-                            <!-- Technical Skills -->
-                            <div class="skill-category" data-category="technical">
-                                <h4>Technical Skills</h4>
-                                <div class="skill-items">
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 95%"></div>
-                                    <span>Web Development (HTML, CSS, JS)</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 90%"></div>
-                                    <span>React.js</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 85%"></div>
-                                    <span>Node.js & Express.js</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 80%"></div>
-                                    <span>MongoDB & MySQL</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 80%"></div>
-                                    <span>Git & GitHub</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 75%"></div>
-                                    <span>Firebase</span>
-                                </div>
-                                </div>
-                            </div>
-
-                            <!-- Cybersecurity & Tools -->
-                            <div class="skill-category" data-category="cybersecurity" style="display:none;">
-                                <h4>Cybersecurity & Tools</h4>
-                                <div class="skill-items">
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 85%"></div>
-                                    <span>Ethical Hacking Essentials</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 80%"></div>
-                                    <span>Penetration Testing (TryHackMe, HTB)</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 75%"></div>
-                                    <span>Wireshark & NMAP</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 70%"></div>
-                                    <span>Cloud Security Concepts</span>
-                                </div>
-                                </div>
-                            </div>
-
-                            <!-- Soft Skills -->
-                            <div class="skill-category" data-category="softskills" style="display:none;">
-                                <h4>Soft Skills</h4>
-                                <div class="skill-items">
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 90%"></div>
-                                    <span>Problem Solving</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 85%"></div>
-                                    <span>Communication</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 80%"></div>
-                                    <span>Team Collaboration</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 75%"></div>
-                                    <span>Time Management</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 80%"></div>
-                                    <span>Adaptability</span>
-                                </div>
-                                <div class="skill-item">
-                                    <div class="skill-progress" style="--progress: 70%"></div>
-                                    <span>Critical Thinking</span>
-                                </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="certifications">
-                            <h4>Certifications</h4>
-                            <div class="cert-grid">
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-laptop-code"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>EC-Council</h5>
-                                    <p>Ethical Hacking Essentials – Cyber Shujaa</p>
-                                </div>
-                                </div>
-
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-brain"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>Power Learn Project</h5>
-                                    <p>Software Engineering Certificate</p>
-                                </div>
-                                </div>
-
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-globe"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>Scrimba</h5>
-                                    <p>Learn JavaScript Essentials</p>
-                                    <p>AI Engineer</p>
-                                    <p>Supabase</p>
-                                </div>
-                                </div>
-
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-globe"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>TechUp Africa</h5>
-                                    <p>AI Engineer</p>
-                                </div>
-                                </div>
-
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-code"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>Udemy</h5>
-                                    <p>Python Complete Course, React Frontend Developer</p>
-                                </div>
-                                </div>
-
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-cloud"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>DevTown</h5>
-                                    <p>Web Dev, Cloud Computing & DevOps</p>
-                                </div>
-                                </div>
-
-                                <div class="cert-card">
-                                <div class="cert-icon">
-                                    <i class="fas fa-book"></i>
-                                </div>
-                                <div class="cert-info">
-                                    <h5>Great Learning</h5>
-                                    <p>Frontend Development in CSS & JS</p>
-                                </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img src="images/profile.jpeg" alt="Portrait of Daniel Giathi" class="about__photo" width="420" height="420" loading="lazy">
+          <div class="about__badge"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Nairobi, Kenya</div>
         </div>
+        <div class="about__content reveal">
+          <div class="section-heading section-heading--left">
+            <p class="section-heading__eyebrow">My perspective</p>
+            <h2 class="section-heading__title">Correct software matters most when money, medicine and records are on the line.</h2>
+          </div>
+          <p class="about__paragraph">
+            I work where software meets real-world consequences: a payment that must not be confirmed twice, a hospital
+            claim that will bounce if one pre-authorisation number is missing, a rural clinic that runs out of ARVs while
+            another lets the same stock expire. These problems reward engineers who read the spec, test the edge cases and
+            design for the failure path first.
+          </p>
+          <p class="about__paragraph">
+            At <a href="https://github.com/ByteGigs-Labs" target="_blank" rel="noopener noreferrer">ByteGigs Labs</a>, a Kenyan
+            software lab building secure, practical tools in the open, I build API infrastructure and domain tools for
+            fintech and healthcare. Alongside that, I design and deliver full-stack business systems (point of sale,
+            logistics CRM, fleet telematics) for operators who need them to work every single day.
+          </p>
+          <div class="principles">
+            <div class="principle">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <h3>Verify, don't trust</h3>
+              <p>Unsigned webhooks are hints. Every payment is confirmed server-side before anything is delivered.</p>
+            </div>
+            <div class="principle">
+              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+              <h3>Deterministic where it counts</h3>
+              <p>Same input, same answer. Language models may explain a decision; they never make it.</p>
+            </div>
+            <div class="principle">
+              <i class="fa-solid fa-vial-circle-check" aria-hidden="true"></i>
+              <h3>Tested like production</h3>
+              <p>Mocks that send real callbacks, nightly contract runs and CI that blocks drift before users see it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-            <div class="section-title">
-                <h2>Featured Projects</h2>
-                <div class="title-decoration">
-                    <span class="line"></span>
-                    <span class="dot"></span>
-                    <span class="line"></span>
-                </div>
-            </div>
-            <p class="section-description">
-                A showcase of selected cybersecurity and development work. Use the filter to explore by category.
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-heading__eyebrow">My skillset</p>
+          <h2 class="section-heading__title">Skills &amp; Expertise</h2>
+          <p class="section-heading__text">The tools I reach for, and how deep I have taken each one in shipped work.</p>
+        </div>
+
+        <div class="skills__grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><i class="fa-solid fa-server" aria-hidden="true"></i> Backend &amp; APIs</h3>
+            <ul class="skill-list">
+              <li><span>TypeScript &amp; Node.js / Express</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>OpenAPI 3.1 &amp; API design</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>Python · Django REST · httpx</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>PHP · Laravel</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>PostgreSQL · MySQL · Drizzle ORM</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>Redis · Celery · background jobs</span><em class="lvl lvl--2">Intermediate</em></li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i> Payments &amp; Integrations</h3>
+            <ul class="skill-list">
+              <li><span>M-PESA Daraja: STK, C2B, B2C, B2B, QR</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>Webhook verification &amp; idempotency</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>PayPal Invoicing &amp; webhooks</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>SMS gateways &amp; command grammars (Twilio)</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>KRA eTIMS integration</span><em class="lvl lvl--2">Intermediate</em></li>
+              <li><span>SDK generation (Kotlin, Swift)</span><em class="lvl lvl--2">Intermediate</em></li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Frontend</h3>
+            <ul class="skill-list">
+              <li><span>React</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>Next.js (App Router)</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>Offline-first PWAs &amp; service workers</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>Tailwind · Material UI · Ant Design</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>Accessible, dependency-free DOM UIs</span><em class="lvl lvl--3">Proficient</em></li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title"><i class="fa-solid fa-lock" aria-hidden="true"></i> Security &amp; Delivery</h3>
+            <ul class="skill-list">
+              <li><span>Auth: JWT, RBAC, PBKDF2, lockout, rate limits</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>GitHub Actions CI/CD &amp; custom actions</span><em class="lvl lvl--4">Strong</em></li>
+              <li><span>OWASP hardening · CSP · input allow-lists</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>Docker &amp; Compose deployments</span><em class="lvl lvl--3">Proficient</em></li>
+              <li><span>Network analysis: Wireshark, tcpdump, Burp</span><em class="lvl lvl--2">Intermediate</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="soft-skills reveal">
+          <span>Requirements discovery</span><span>Technical writing</span><span>Ownership end to end</span>
+          <span>Code review</span><span>Working with non-technical operators</span><span>Shipping under deadlines</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-heading__eyebrow">My work</p>
+          <h2 class="section-heading__title">Selected Projects</h2>
+          <p class="section-heading__text">Infrastructure, domain tools and business platforms, each built around a real operational problem.</p>
+        </div>
+
+        <div class="project-filter" role="tablist" aria-label="Filter projects">
+          <button class="hex hex--active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="hex" data-filter="payments" role="tab" aria-selected="false">Payments</button>
+          <button class="hex" data-filter="health" role="tab" aria-selected="false">HealthTech</button>
+          <button class="hex" data-filter="business" role="tab" aria-selected="false">Business Systems</button>
+          <button class="hex" data-filter="security" role="tab" aria-selected="false">Security</button>
+        </div>
+
+        <!-- Flagship -->
+        <article class="flagship reveal" data-category="payments">
+          <div class="flagship__body">
+            <p class="project__label"><i class="fa-solid fa-star" aria-hidden="true"></i> Flagship · ByteGigs Labs · Apache-2.0</p>
+            <h3 class="flagship__title">daraja-openapi</h3>
+            <p class="flagship__pitch">
+              Safaricom publishes no machine-readable description of M-PESA Daraja, so every library re-reads the docs and guesses.
+              I wrote the API down once, as a verified OpenAPI 3.1 spec, and generated clients and a callback-sending mock from it.
             </p>
-            <div class="project-filter">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="development">Development</button>
-                <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+            <ul class="project__highlights">
+              <li><strong>One spec, five SDKs:</strong> TypeScript (zero runtime deps), Python (sync + async), PHP, Kotlin and Swift.</li>
+              <li><strong>Nightly contract run</strong> against the real sandbox; drift opens a <code>spec-drift</code> issue automatically. It caught Daraja returning HTTP 429 to an STK Query sent seconds after the push.</li>
+              <li><strong>Safe by default:</strong> shared token refresh, Kenyan-time STK passwords, field-limit validation, and STK Push is never auto-retried, so customers never get a double prompt.</li>
+              <li><strong>CI without sandbox keys:</strong> <code>@bytegigs/daraja-mock</code> and a GitHub Action send real callbacks, with test numbers for every outcome.</li>
+            </ul>
+            <div class="project__tags">
+              <span>OpenAPI 3.1</span><span>TypeScript</span><span>Python</span><span>PHP</span><span>Kotlin</span><span>Swift</span><span>GitHub Actions</span>
             </div>
+            <div class="project__links">
+              <a href="https://bytegigs-labs.github.io/daraja-openapi/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-book" aria-hidden="true"></i> Docs</a>
+              <a href="https://github.com/ByteGigs-Labs/daraja-openapi" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              <a href="https://github.com/ByteGigs-Labs/daraja-mock-action" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">Mock Action</a>
+              <a href="https://github.com/ByteGigs-Labs/kibanda" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">Kibanda reference shop</a>
             </div>
-
-            <div class="projects-grid">
-                <!-- Project Card -->
-                <div class="project-card" data-category="development">
-                    <img src="./images/travel-agent.png" alt="TravelAI" class="project-img">
-                    <div class="project-body">
-                    <h3>TravelAI</h3>
-                    <p>
-                        A React-powered travel planner React app that creates personalized itineraries with real weather, 
-                        AI-generated images, and smart tips. 
-                    </p>
-                    <div class="project-tags">
-                        <span>React.js</span><span>OpenAPI</span><span>TailwindCSS</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://ai-travel-agent-tau.vercel.app/" target="_blank" class="btn">Live</a>
-                        <a href="https://github.com/Giathi-Daniel/AI-Travel-Agent" target="_blank" class="btn-outline">Code</a>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="development">
-                    <img src="./images/recipe-ai.png" alt="RecipeAI" class="project-img">
-                    <div class="project-body">
-                    <h3>RecipeAI</h3>
-                    <p>
-                        RecipeAI — An AI-powered recipe assistant that turns photos or messy text into structured, 
-                        scalable, and adaptable recipes — with smart substitutions and nutrition info.
-                    </p>
-                    <div class="project-tags">
-                        <span>Next.JS</span><span>OpenAPI</span><span>TailwindCSS</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://recipe-ai-snap.vercel.app/" target="_blank" class="btn">Live</a>
-                        <a href="https://github.com/Giathi-Daniel/RecipeAI---Snap-Scan-Cook" target="_blank" class="btn-outline">Code</a>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="development">
-                    <img src="./images/popchoice.png" alt="popchoice-cinema-quest" class="project-img">
-                    <div class="project-body">
-                    <h3>popchoice-cinema-quest</h3>
-                    <p>
-                        Smart movie suggestions using OpenAI and Supabase vector search. 
-                        Answer a few questions to get personalized picks with posters. 
-                        Built with TypeScript and TMDB.
-                    </p>
-                    <div class="project-tags">
-                        <span>OpenAPI</span><span>TypeScript</span><span>TailwindCSS</span><span>Supabase</span><span>Tmdb</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://popchoice-cinema-quest.vercel.app/" target="_blank" class="btn">Live</a>
-                        <a href="https://github.com/Giathi-Daniel/popchoice-cinema-quest" target="_blank" class="btn-outline">Code</a>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="development">
-                    <img src="./images/testq.png" alt="TESTQ APP" class="project-img">
-                    <div class="project-body">
-                        <h3>TESTQ APP</h3>
-                        <p>
-                        A real-time quiz app integrated with the Trivia API to fetch dynamic questions. 
-                        It features a timer for each question and provides instant feedback upon submission.
-                        </p>
-                        <div class="project-tags">
-                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
-                        </div>
-                        <div class="project-actions">
-                        <a href="https://extion-infotech.vercel.app/" target="_blank" class="btn">Live</a>
-                        <a href="https://github.com/Giathi-Daniel/EXTION-INFOTECH/tree/main/01%20-%20QuizApp" target="_blank" class="btn-outline">Code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="cybersecurity">
-                    <img src="./images/mern.webp" alt="MERN App Coming Soon" class="project-img">
-                    <div class="project-body">
-                        <h3>MERN Stack Secure App</h3>
-                        <p>
-                        Currently building a full-stack MERN application focused on secure user authentication, data validation, and protected API routing. 
-                        This project reflects my commitment to merging full-stack development with cybersecurity best practices.
-                        </p>
-                        <div class="project-tags">
-                        <span>MERN</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Security</span>
-                        </div>
-                        <div class="project-actions">
-                        <button class="btn-outline" disabled style="opacity: 0.6; cursor: not-allowed;">Work in Progress</button>
-                        <a href="#contact" class="btn">Get Notified</a>
-                        </div>
-                    </div>
-                </div>
-
+          </div>
+          <div class="flagship__visual" aria-hidden="true">
+            <div class="ops">
+              <p class="ops__head">Operations verified against sandbox</p>
+              <ul>
+                <li><span>STK Push · STK Query</span><i class="fa-solid fa-check"></i></li>
+                <li><span>Dynamic QR</span><i class="fa-solid fa-check"></i></li>
+                <li><span>C2B register · simulate</span><i class="fa-solid fa-check"></i></li>
+                <li><span>B2C · B2B payouts</span><i class="fa-solid fa-check"></i></li>
+                <li><span>Reversal · transaction status</span><i class="fa-solid fa-check"></i></li>
+                <li><span>Account balance</span><i class="fa-solid fa-check"></i></li>
+              </ul>
+              <pre><code>npm install @bytegigs/daraja</code></pre>
             </div>
+          </div>
+        </article>
+
+        <div class="projects__grid">
+          <!-- Hakiki -->
+          <article class="project-card reveal" data-category="health security">
+            <div class="project-card__media"><img src="images/projects/hakiki.webp" alt="Hakiki verdict screen showing a caesarean claim flagged for missing pre-authorisation, with the fix offered" loading="lazy" width="1200" height="750"></div>
+            <div class="project-card__body">
+              <p class="project__label">HealthTech · ByteGigs Labs</p>
+              <h3>Hakiki Claims</h3>
+              <p>Glass-box pre-auditor for Social Health Authority claims. It tells a Kenyan hospital which SHA rule a claim would break, cites the regulation, and offers the smallest fix, before the claim is submitted.</p>
+              <ul class="project__highlights">
+                <li>Verdicts reasoned in MeTTa / OpenCog Hyperon; the LLM only phrases explanations, behind a guard that discards anything contradicting the verdict.</li>
+                <li>Cited rules, one-click fixes and revenue-at-risk; patient IDs hashed on arrival, hash-chained audit log.</li>
+              </ul>
+              <div class="project__tags"><span>Python</span><span>MeTTa</span><span>Hyperon</span><span>Audit log</span></div>
+              <div class="project__links">
+                <a href="https://github.com/ByteGigs-Labs/hakiki-claims" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- TibaFlow -->
+          <article class="project-card reveal" data-category="health">
+            <div class="project-card__media"><img src="images/projects/tibaflow.webp" alt="TibaFlow dashboard with stock positions and transfer recommendations across northern Kenyan clinics" loading="lazy" width="1200" height="750"></div>
+            <div class="project-card__body">
+              <p class="project__label">HealthTech · Code for Change 2026</p>
+              <h3>TibaFlow</h3>
+              <p>Forecasts medicine stockouts weeks ahead from plain SMS reports and moves near-expiry surplus between rural clinics before it is wasted.</p>
+              <ul class="project__highlights">
+                <li>Pharmacists report from any feature phone with a strict allow-list SMS grammar (<code>DSP 4821 TLD 3</code>).</li>
+                <li>EWMA forecasting and an expiry-aware transfer planner; PBKDF2 PINs, lockout and a hash-pinned CSP.</li>
+              </ul>
+              <div class="project__tags"><span>JavaScript</span><span>Event sourcing</span><span>esbuild</span><span>SDG 3</span></div>
+              <div class="project__links">
+                <a href="https://bytegigs-labs.github.io/TibaFlow/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+                <a href="https://github.com/ByteGigs-Labs/TibaFlow" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Duka POS -->
+          <article class="project-card reveal" data-category="business payments">
+            <div class="project-card__media"><img src="images/projects/dukapos.webp" alt="Collage of Duka POS screens: sales, inventory and reports" loading="lazy" width="1200" height="750"></div>
+            <div class="project-card__body">
+              <p class="project__label">Business Systems · Retail &amp; Wholesale</p>
+              <h3>Duka POS</h3>
+              <p>Multi-branch point of sale and back office for Kenyan retailers, wholesalers and restaurants, built to keep selling when the internet drops.</p>
+              <ul class="project__highlights">
+                <li>Retail, wholesale (split-unit billing, debtors, creditors), restaurant orders and shifts, payroll and HR in one platform.</li>
+                <li>Offline-first PWA; row-locked stock ledger, idempotent payments, KRA eTIMS and 120+ test files.</li>
+              </ul>
+              <div class="project__tags"><span>Next.js 16</span><span>Express 5</span><span>PostgreSQL</span><span>Drizzle</span><span>PWA</span></div>
+              <div class="project__links">
+                <a href="https://github.com/Giathi-Daniel/Duka-POS" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mzansi -->
+          <article class="project-card reveal" data-category="business">
+            <div class="project-card__media project-card__media--diagram" aria-hidden="true">
+              <div class="arch">
+                <div class="arch__row"><span class="arch__node arch__node--hi">React 18 · Vite</span></div>
+                <div class="arch__arrow"></div>
+                <div class="arch__row"><span class="arch__node arch__node--hi">Django REST API · JWT</span></div>
+                <div class="arch__arrow"></div>
+                <div class="arch__row">
+                  <span class="arch__node">MySQL 8</span><span class="arch__node">Redis</span><span class="arch__node">Celery + Beat</span>
+                </div>
+                <div class="arch__row arch__row--small">
+                  <span>parcels</span><span>routes</span><span>fleet</span><span>finance</span><span>payroll</span><span>HR</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <p class="project__label">Business Systems · Logistics CRM</p>
+              <h3>Mzansi Logistics CRM</h3>
+              <p>Operations platform for a courier and logistics business: parcels, routes, vehicles, people, commissions, finance and customer support in one system.</p>
+              <ul class="project__highlights">
+                <li>Django REST backend split into domain apps (parcels, route and vehicle management, finance, payroll, HR).</li>
+                <li>Celery jobs for SMS and email, M-PESA payments, Docker and auto-deploy on every push.</li>
+              </ul>
+              <div class="project__tags"><span>Django 5</span><span>React</span><span>MySQL</span><span>Celery</span><span>Docker</span></div>
+              <div class="project__links">
+                <a href="https://github.com/Giathi-Daniel/mzansi-logistics" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FleetTracker -->
+          <article class="project-card reveal" data-category="business">
+            <div class="project-card__media"><img src="images/projects/fleettracker.webp" alt="FleetTracker overview dashboard with vehicles, fuel and alerts" loading="lazy" width="1200" height="750"></div>
+            <div class="project-card__body">
+              <p class="project__label">Business Systems · Telematics</p>
+              <h3>FleetTracker</h3>
+              <p>Fleet telematics platform that turns vehicle sensor data into mileage, fuel, maintenance and potential-theft alerts for multi-company operators.</p>
+              <ul class="project__highlights">
+                <li>Sensor ingestion API for position, RPM, roll, pitch and fuel readings, with monthly mileage roll-ups.</li>
+                <li>Theft alerts, maintenance and fuel tracking; modernised to Laravel 10 / PHP 8.3 with Docker and Redis queues.</li>
+              </ul>
+              <div class="project__tags"><span>Laravel 10</span><span>PHP 8.3</span><span>Redis</span><span>Docker</span><span>DomPDF</span></div>
+              <div class="project__links">
+                <a href="https://github.com/Giathi-Daniel/fleettracker" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kweli -->
+          <article class="project-card reveal" data-category="payments">
+            <div class="project-card__media"><img src="images/projects/kweli.webp" alt="Kweli proof ledger listing PayPal payments with pass, warning and fail badges for seven proof checks" loading="lazy" width="1200" height="750"></div>
+            <div class="project-card__body">
+              <p class="project__label">Payments · ByteGigs Labs</p>
+              <h3>Kweli</h3>
+              <p>AI agent that gives freelancers a verifiable paper trail for every PayPal payment, so a compliance review is answered in one click instead of a frozen balance.</p>
+              <ul class="project__highlights">
+                <li>Drafts an engagement agreement from a WhatsApp or email thread; the client accepts it by link, timestamped.</li>
+                <li>Creates real PayPal invoices (Invoicing v2) tied to agreements; webhooks close the proof chain.</li>
+              </ul>
+              <div class="project__tags"><span>Python</span><span>PayPal APIs</span><span>AI agents</span></div>
+              <div class="project__links">
+                <a href="https://kweli-web.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
+                <a href="https://github.com/ByteGigs-Labs/kweli" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
         </div>
+
+        <p class="projects__subhead reveal">More open-source tools</p>
+        <div class="projects__grid projects__grid--compact">
+          <!-- Ngoja -->
+          <article class="project-card project-card--compact reveal" data-category="security">
+            <div class="project-card__body">
+              <p class="project__label">Security · ByteGigs Labs</p>
+              <h3>Ngoja</h3>
+              <p>Scam-message checker for M-PESA users. Paste an SMS, WhatsApp or email and see the exact words that look like fraud, each explained in plain language.</p>
+              <ul class="project__highlights">
+                <li>English, Swahili and Sheng patterns; flags fake M-PESA receipts sent from personal numbers.</li>
+                <li>Unmasks look-alike links without opening them; runs fully on-device and offline, so nothing pasted is sent or stored.</li>
+              </ul>
+              <div class="project__tags"><span>TypeScript</span><span>PWA</span><span>Privacy by design</span></div>
+              <div class="project__links">
+                <a href="https://github.com/ByteGigs-Labs/Ngoja" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kibanda -->
+          <article class="project-card project-card--compact reveal" data-category="payments security">
+            <div class="project-card__body">
+              <p class="project__label">Payments · Reference app</p>
+              <h3>Kibanda</h3>
+              <p>A sample Node.js shop showing how to take M-PESA STK Push payments safely, built only from the public SDK and docs.</p>
+              <ul class="project__highlights">
+                <li>Forged "paid" callbacks change nothing: every callback is confirmed by STK Query (tested in CI).</li>
+                <li>Server-side pricing, secret callback URL checked in constant time, per-IP checkout rate limits.</li>
+              </ul>
+              <div class="project__tags"><span>Node.js</span><span>Daraja mock</span><span>CI</span></div>
+              <div class="project__links">
+                <a href="https://github.com/ByteGigs-Labs/kibanda" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- DevShield -->
+          <article class="project-card project-card--compact reveal" data-category="security">
+            <div class="project-card__body">
+              <p class="project__label">Security · Open-source CLI</p>
+              <h3>DevShield CLI</h3>
+              <p>Scans web projects for exposed secrets, debug mode, weak CORS, missing headers, JWT and cookie issues, plus Docker and CI misconfigurations.</p>
+              <ul class="project__highlights">
+                <li>Plugin-based rule engine covering Laravel, Node.js, React, Next.js, Express and Docker.</li>
+                <li>Multi-format reports for pipelines and safe auto-fixes for supported rules.</li>
+              </ul>
+              <div class="project__tags"><span>Python 3.11</span><span>CLI</span><span>OWASP</span></div>
+              <div class="project__links">
+                <a href="https://github.com/ByteGigs-Labs/DevShield-CLI" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="earlier reveal">
+          <p class="earlier__title">Earlier work</p>
+          <ul>
+            <li><a href="https://github.com/Giathi-Daniel/AI-Travel-Agent" target="_blank" rel="noopener noreferrer">TravelAI</a> <span>React itinerary planner with live weather and AI imagery</span></li>
+            <li><a href="https://github.com/Giathi-Daniel/RecipeAI---Snap-Scan-Cook" target="_blank" rel="noopener noreferrer">RecipeAI</a> <span>Next.js recipe extraction from photos and text</span></li>
+            <li><a href="https://github.com/Giathi-Daniel/popchoice-cinema-quest" target="_blank" rel="noopener noreferrer">PopChoice</a> <span>Movie picks with Supabase vector search</span></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-<!--     Whatsapp -->
-    <a
-      href="https://wa.me/254716738500"
-      class="whatsapp-float"
-      target="_blank"
-      aria-label="Chat on WhatsApp"
-    >
-      <i class="fab fa-whatsapp"></i>
-    </a>
-
-
-    <!-- Lab Challenges Section -->
-    <section id="challenges" class="challenges">
-        <div class="container">
-            <div class="section-title">
-                <h2>Lab Challenges</h2>
-                <div class="title-decoration">
-                    <span class="line"></span>
-                    <span class="dot"></span>
-                    <span class="line"></span>
-                </div>
-            </div>
-            <div class="section-subtitle">
-                <p>Explore my solutions to cybersecurity challenges and CTF competitions.</p>
-            </div>
-            <div class="challenges-grid">
-                <div class="challenge-card">
-                    <div class="challenge-header">
-                        <h3>TCP/IP and OSI Models in Action</h3>
-                        <span class="difficulty easy">Easy</span>
-                    </div>
-                    <div class="challenge-content">
-                        <p><strong>Problem:</strong> Simulate network traffic to analyze the flow of data through the TCP/IP and OSI models using Cisco Packet Tracer.</p>
-                        <p><strong>Approach:</strong> Used Cisco Packet Tracer's simulation mode to trace HTTP requests and responses between a web client and server, examining packet details across OSI layers.</p>
-                        <div class="tools-used">
-                            <span class="tool-tag"><i class="fas fa-desktop"></i> Cisco Packet Tracer</span>
-                            <span class="tool-tag"><i class="fas fa-network-wired"></i> Network Protocols (HTTP, DNS, TCP/IP)</span>
-                        </div>
-                        <p><strong>Lessons Learned:</strong> Gained practical understanding of encapsulation and decapsulation, port usage, and protocol interactions in layered network communication.</p>
-                    </div>
-                    <button class="solution-btn" data-pdf="tcp_osi_models_lab.pdf">
-                        <i class="fas fa-file-pdf"></i> View Solution PDF
-                    </button>
-                </div>
-
-                <div class="challenge-card">
-                    <div class="challenge-header">
-                        <h3>Use Wireshark to Examine Network Traffic</h3>
-                        <span class="difficulty medium">Medium</span>
-                    </div>
-                    <div class="challenge-content">
-                        <p><strong>Problem:</strong> Capture and analyze ICMP network traffic using Wireshark to understand packet headers, IP addresses, and MAC addresses on both local and remote hosts.</p>
-                        <p><strong>Approach:</strong> Retrieved local PC IP and MAC addresses using command prompt, started Wireshark capture on the active interface, applied ICMP filters to isolate ping traffic, captured local and remote ICMP packets by pinging team member PCs and public websites, then examined IP and MAC address details within packet frames.</p>
-                        <div class="tools-used">
-                        <span class="tool-tag"><i class="fas fa-wifi"></i> Wireshark</span>
-                        <span class="tool-tag"><i class="fas fa-terminal"></i> Windows Command Prompt</span>
-                        </div>
-                        <p><strong>Lessons Learned:</strong> Gained understanding of how ICMP traffic is structured and encapsulated within Ethernet and IPv4 headers, the difference in MAC addressing for local versus remote hosts, and the importance of firewall configuration for allowing ICMP traffic.</p>
-                    </div>
-                    <button class="solution-btn" data-pdf="wireshark_network_traffic.pdf">
-                        <i class="fas fa-file-pdf"></i> View Solution PDF
-                    </button>
-                </div>
-
-
-                <div class="challenge-card">
-                    <div class="challenge-header">
-                        <h3>Packet Tracer - Build a Switch and Router Network</h3>
-                        <span class="difficulty medium">Medium</span>
-                    </div>
-                    <div class="challenge-content">
-                        <p><strong>Problem:</strong> Configure and verify connectivity in a network consisting of a Cisco router, switch, and two PCs using Packet Tracer. Assign IP addresses, configure interfaces, and test network communication.</p>
-                        <p><strong>Approach:</strong> Set up the physical topology with the appropriate cabling, initialize devices, assign IP addressing according to the addressing table, configure router and switch interfaces and passwords, enable IPv6 routing, and verify connectivity by testing pings between devices.</p>
-                        <div class="tools-used">
-                        <span class="tool-tag"><i class="fas fa-network-wired"></i> Cisco Packet Tracer</span>
-                        <span class="tool-tag"><i class="fas fa-terminal"></i> Cisco IOS CLI</span>
-                        <span class="tool-tag"><i class="fas fa-desktop"></i> Windows Command Prompt</span>
-                        </div>
-                        <p><strong>Lessons Learned:</strong> Hands-on practice with Cisco IOS commands for interface configuration, IP addressing, VLAN setup, routing verification, and troubleshooting connectivity issues.</p>
-                    </div>
-                    <button class="solution-btn" data-pdf="packet_tracer_network_lab.pdf">
-                        <i class="fas fa-file-pdf"></i> View Solution PDF
-                    </button>
-                </div>
-
-                <div class="challenge-card">
-                    <div class="challenge-header">
-                        <h3>HTB Academy - Introduction to Network Traffic Analysis</h3>
-                        <span class="difficulty medium">Medium</span>
-                    </div>
-                    <div class="challenge-content">
-                        <p><strong>Problem:</strong> Analyze captured network traffic to identify protocols, investigate packet structures, and detect anomalies that could indicate malicious activity.</p>
-                        <p><strong>Approach:</strong> Load PCAP files into Wireshark, apply display filters to isolate relevant traffic, examine protocol layers, analyze header and payload data, and document findings based on observed anomalies or suspicious behaviors.</p>
-                        <div class="tools-used">
-                            <span class="tool-tag"><i class="fas fa-network-wired"></i> Wireshark</span>
-                            <span class="tool-tag"><i class="fas fa-terminal"></i> tcpdump</span>
-                            <span class="tool-tag"><i class="fas fa-file-alt"></i> PCAP Files</span>
-                        </div>
-                        <p><strong>Lessons Learned:</strong> Developed a foundational understanding of network traffic analysis, including interpreting protocol behavior, using filters effectively, and recognizing potential indicators of compromise within packet data.</p>
-                    </div>
-                    <button class="solution-btn" data-pdf="htb_network_traffic_analysis.pdf">
-                        <i class="fas fa-file-pdf"></i> View Solution PDF
-                    </button>
-                </div>
-
-                <div class="challenge-card">
-                    <div class="challenge-header">
-                        <h3>TryHackMe - DNS In Detail</h3>
-                        <span class="difficulty medium">Medium</span>
-                    </div>
-                    <div class="challenge-content">
-                        <p><strong>Problem:</strong> Explore the Domain Name System (DNS) to understand how domain resolution works, identify different DNS record types, and perform reconnaissance using DNS enumeration techniques.</p>
-                        <p><strong>Approach:</strong> Study DNS fundamentals including zones and records, use tools like <code>nslookup</code> and <code>dig</code> for querying records, and employ enumeration tools to discover subdomains, misconfigurations, and exposed information.</p>
-                        <div class="tools-used">
-                            <span class="tool-tag"><i class="fas fa-globe"></i> dig</span>
-                            <span class="tool-tag"><i class="fas fa-terminal"></i> nslookup</span>
-                            <span class="tool-tag"><i class="fas fa-search"></i> DNSRecon</span>
-                        </div>
-                        <p><strong>Lessons Learned:</strong> Gained insight into how DNS functions at a technical level, learned to interpret different DNS record types, and understood how attackers exploit DNS for information gathering.</p>
-                    </div>
-                    <button class="solution-btn" data-pdf="tryhackme_dns_in_detail.pdf">
-                        <i class="fas fa-file-pdf"></i> View Solution PDF
-                    </button>
-                </div>
-
-                <div class="challenge-card">
-                    <div class="challenge-header">
-                        <h3>HTB Academy - Web Requests</h3>
-                        <span class="difficulty medium">Medium</span>
-                    </div>
-                    <div class="challenge-content">
-                        <p><strong>Problem:</strong> Understand how HTTP and HTTPS work, analyze the structure of web requests and responses, and identify security implications in real-world web communications.</p>
-                        <p><strong>Approach:</strong> Examine HTTP methods, headers, status codes, and cookies. Use tools to intercept and manipulate web traffic, inspect request/response cycles, and simulate browser communication with web servers.</p>
-                        <div class="tools-used">
-                            <span class="tool-tag"><i class="fas fa-globe"></i> HTTP/S Protocol</span>
-                            <span class="tool-tag"><i class="fas fa-spider"></i> Burp Suite</span>
-                            <span class="tool-tag"><i class="fas fa-terminal"></i> cURL</span>
-                        </div>
-                        <p><strong>Lessons Learned:</strong> Developed a deep understanding of HTTP communication, learned to analyze and modify web requests, and explored vulnerabilities like insecure headers and exposed data in HTTP traffic.</p>
-                    </div>
-                    <button class="solution-btn" data-pdf="htb_web_requests.pdf">
-                        <i class="fas fa-file-pdf"></i> View Solution PDF
-                    </button>
-                </div>
-            </div>
-        </div>
-        
-        <!--   Load More Button    -->
-        <div class="load-more-container">
-          <button id="loadMoreBtn">Load More</button>
+    <!-- EXPERIENCE -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-heading__eyebrow">Journey so far</p>
+          <h2 class="section-heading__title">Experience</h2>
         </div>
 
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <p class="timeline-date">2026 — Present</p>
+              <h3 class="timeline-title">Software Engineer</h3>
+              <p class="timeline-org">ByteGigs Labs · Nairobi, Kenya</p>
+              <p class="timeline-description">Building open-source infrastructure and domain tools for fintech and healthcare in East Africa.</p>
+              <ul class="timeline-highlights">
+                <li>Authored the verified Daraja OpenAPI 3.1 spec, five SDKs, a callback-sending mock and a GitHub Action for keyless CI.</li>
+                <li>Built Hakiki, a MeTTa-based SHA claims pre-auditor with cited rules, counterfactual fixes and a tamper-evident audit log.</li>
+                <li>Shipped TibaFlow (Code for Change 2026), Kweli, Ngoja and DevShield CLI.</li>
+              </ul>
+              <div class="timeline-tags"><span>TypeScript</span><span>Python</span><span>OpenAPI</span><span>GitHub Actions</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <p class="timeline-date">2025 — Present</p>
+              <h3 class="timeline-title">Full-Stack Engineer</h3>
+              <p class="timeline-org">Independent · Client systems</p>
+              <p class="timeline-description">Designing, building and running business platforms for operators across retail, logistics and transport.</p>
+              <ul class="timeline-highlights">
+                <li>Duka POS: multi-branch retail, wholesale and restaurant POS with offline sync, eTIMS and payroll.</li>
+                <li>Mzansi Logistics: Django + React CRM with Celery jobs, SMS, M-PESA and automated deployment.</li>
+                <li>FleetTracker: modernised a Laravel telematics platform to Laravel 10 / PHP 8.3 with Docker.</li>
+              </ul>
+              <div class="timeline-tags"><span>Next.js</span><span>Express</span><span>Django</span><span>Laravel</span><span>Docker</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <p class="timeline-date">2024</p>
+              <h3 class="timeline-title">Software Engineering Programme</h3>
+              <p class="timeline-org">Power Learn Project</p>
+              <p class="timeline-description">Delivered mobile and Python applications in Agile teams, owning project lifecycles from design to delivery.</p>
+              <div class="timeline-tags"><span>Python</span><span>Mobile</span><span>Agile</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <p class="timeline-date">Jun 2024 — Aug 2024</p>
+              <h3 class="timeline-title">Web Development Intern</h3>
+              <p class="timeline-org">Extion-Infotech</p>
+              <p class="timeline-description">Built a quiz app, an e-commerce platform and portfolio features across React, Node.js and MongoDB.</p>
+              <div class="timeline-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <p class="timeline-date">Apr 2024 — Jun 2024</p>
+              <h3 class="timeline-title">Web Development Intern</h3>
+              <p class="timeline-org">CODSOFT</p>
+              <p class="timeline-description">Built landing pages and front-end components with a focus on clean UI and performance.</p>
+              <div class="timeline-tags"><span>JavaScript</span><span>HTML/CSS</span><span>Responsive design</span></div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-content">
+              <p class="timeline-date">2022 — 2025</p>
+              <h3 class="timeline-title">BSc. Information Technology</h3>
+              <p class="timeline-org">Zetech University</p>
+              <p class="timeline-description">Software engineering, web development, networking and database systems.</p>
+              <div class="timeline-tags"><span>Software engineering</span><span>Networking</span><span>Databases</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs reveal">
+          <p class="certs__title">Certifications</p>
+          <div class="certs__grid">
+            <div class="cert"><i class="fa-solid fa-user-shield" aria-hidden="true"></i><div><strong>EC-Council</strong><span>Ethical Hacking Essentials (Cyber Shujaa)</span></div></div>
+            <div class="cert"><i class="fa-solid fa-code" aria-hidden="true"></i><div><strong>Power Learn Project</strong><span>Software Engineering</span></div></div>
+            <div class="cert"><i class="fa-solid fa-robot" aria-hidden="true"></i><div><strong>Scrimba · TechUp Africa</strong><span>AI Engineer, Supabase, JavaScript</span></div></div>
+            <div class="cert"><i class="fa-solid fa-cloud" aria-hidden="true"></i><div><strong>DevTown</strong><span>Web, Cloud Computing &amp; DevOps</span></div></div>
+            <div class="cert"><i class="fa-brands fa-python" aria-hidden="true"></i><div><strong>Udemy</strong><span>Python, React Front-end</span></div></div>
+            <div class="cert"><i class="fa-solid fa-book" aria-hidden="true"></i><div><strong>Great Learning</strong><span>Front-end Development</span></div></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-    <div class="container">
-        <div class="contact-header">
-        <h2 class="contact-title">Let’s Connect</h2>
-        <p class="contact-description">
-            I’d love to hear from you — whether you have a project in mind, a question, or just want to say hi!
-        </p>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-heading__eyebrow">Get in touch</p>
+          <h2 class="section-heading__title">Let's build something reliable</h2>
+          <p class="section-heading__text">Payments integration, a business platform, or a security review of what you already run: tell me about it.</p>
         </div>
 
-        <div class="contact-grid">
-        <!-- Contact Form -->
-        <form action="https://formspree.io/f/mzzgeego" method="POST" id="emailForm" class="form-card">
-            <div class="form-title">Send a Message</div>
+        <div class="contact__grid">
+          <form action="https://formspree.io/f/mzzgeego" method="POST" id="contactForm" class="contact-form reveal" novalidate>
             <div class="form-row">
-                <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" required />
-                <input type="email" id="email" name="email" class="form-input" placeholder="Your Email" required />
+              <div class="form-group">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" autocomplete="name" maxlength="100" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
+              </div>
             </div>
-            <input type="text" id="subject" name="subject" class="form-input full-width" placeholder="Subject" required />
-            <textarea id="message" name="message" class="form-input full-width" placeholder="Your Message" required></textarea>
-            <button type="submit" class="btn-submit">Send</button>
-        </form>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" maxlength="150" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
+            </div>
+            <!-- honeypot -->
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn btn--primary">Send Message <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
 
-
-        <!-- Contact Details -->
-        <div class="info-card">
-            <div class="info-block">
-            <i class="fas fa-envelope"></i>
-            <div>
-                <h4>Email</h4>
-                <p>giathidaniel252@gmail.com</p>
+          <div class="contact-info reveal">
+            <div class="contact-info__item">
+              <span class="contact-info__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+              <div class="contact-info__content"><p class="contact-info__label">Email</p><a class="contact-info__value" href="mailto:giathidaniel252@gmail.com">giathidaniel252@gmail.com</a></div>
             </div>
+            <div class="contact-info__item">
+              <span class="contact-info__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+              <div class="contact-info__content"><p class="contact-info__label">Location</p><p class="contact-info__value">Nairobi, Kenya (EAT, UTC+3)</p></div>
             </div>
-            <div class="info-block">
-            <i class="fas fa-phone"></i>
-            <div>
-                <h4>Phone</h4>
-                <p>0716738500</p>
+            <div class="contact-info__item">
+              <span class="contact-info__icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+              <div class="contact-info__content"><p class="contact-info__label">Work preference</p><p class="contact-info__value">Remote preferred · hybrid or on-site in Nairobi</p></div>
             </div>
+            <div class="contact-info__item">
+              <span class="contact-info__icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+              <div class="contact-info__content"><p class="contact-info__label">Response time</p><p class="contact-info__value">Usually within 24 hours</p></div>
             </div>
-            <div class="info-block">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-                <h4>Location</h4>
-                <p>Nairobi, Kenya</p>
+            <div class="contact-info__socials">
+              <a href="https://github.com/Giathi-Daniel" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://linkedin.com/in/giathi-daniel" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://x.com/DanielGiat72255" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="https://medium.com/@giathidaniel252" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="fa-brands fa-medium"></i></a>
+              <a href="https://wa.me/254716738500" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
             </div>
-            </div>
-            <div class="social-bar">
-            <a href="https://linkedin.com/in/giathi-daniel" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://github.com/Giathi-Daniel" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://x.com/DanielGiat72255" title="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
-            <a href="https://medium.com/@giathidaniel252" title="Medium" target="_blank"><i class="fab fa-medium-m"></i></a>
-            </div>
+          </div>
         </div>
-        </div>
-    </div>
+      </div>
     </section>
+  </main>
 
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">Daniel Ndung'u</div>
-                <ul class="footer-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#resume">Resume</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#challenges">Challenges</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                <p class="copyright">© Daniel Ndung'u – All Rights Reserved. Code not open-sourced.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- PDF Modal -->
-    <div class="modal" id="pdfModal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h3 id="modalTitle">Challenge Solution</h3>
-                <button class="close-modal">&times;</button>
-            </div>
-            <iframe class="pdf-viewer" id="pdfViewer" src="" frameborder="0"></iframe>
-        </div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo">giathi.dev</a>
+        <p class="footer__tagline">Payments infrastructure, compliance tooling and secure business platforms, built in Nairobi.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Quick links</p>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Connect</p>
+        <ul class="footer-links">
+          <li><a href="mailto:giathidaniel252@gmail.com">Email</a></li>
+          <li><a href="https://github.com/Giathi-Daniel" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://github.com/ByteGigs-Labs" target="_blank" rel="noopener noreferrer">ByteGigs Labs</a></li>
+          <li><a href="https://linkedin.com/in/giathi-daniel" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
     </div>
+    <p class="footer__copy">© <span id="year">2026</span> Daniel Giathi. All rights reserved.</p>
+  </footer>
 
-    <!-- Particles.js -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <!-- Script.js -->
-    <script src="script.js"></script>
+  <a href="https://wa.me/254716738500" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+
+  <script src="script.js" defer></script>
 </body>
 </html>
