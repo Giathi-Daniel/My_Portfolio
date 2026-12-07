@@ -51,7 +51,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -87,8 +87,8 @@
           <p class="hero__subtitle" aria-live="polite"><span id="roleText">Payments &amp; API Engineer</span><span class="typing-cursor" aria-hidden="true">|</span></p>
           <p class="hero__description">
             Software engineer in Nairobi. I wrote the verified OpenAPI spec and five client SDKs for Safaricom's
-            M-PESA Daraja API, built a glass-box SHA claims pre-auditor for Kenyan hospitals, and ship multi-branch
-            POS and logistics platforms that real businesses run on, with security designed in rather than bolted on.
+            M-PESA Daraja API, built a glass-box SHA claims pre-auditor for Kenyan hospitals, and ship POS, logistics and
+            booking platforms that real businesses run on, with security designed in rather than bolted on.
           </p>
           <div class="hero__actions">
             <a href="#projects" class="btn btn--primary">Explore Selected Work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
@@ -100,8 +100,8 @@
               <span class="hero__meta-label">Daraja SDKs shipped<br>TS · Python · PHP · Kotlin · Swift</span>
             </div>
             <div class="hero__meta-item">
-              <span class="hero__meta-number">12</span>
-              <span class="hero__meta-label">Production-grade systems<br>&amp; open-source tools</span>
+              <span class="hero__meta-number">3</span>
+              <span class="hero__meta-label">Live client platforms<br>in Kenya, SA &amp; the US</span>
             </div>
             <div class="hero__meta-item">
               <span class="hero__meta-number">Nightly</span>
@@ -250,22 +250,14 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="section-heading__eyebrow">My work</p>
-          <h2 class="section-heading__title">Selected Projects</h2>
-          <p class="section-heading__text">Infrastructure, domain tools and business platforms, each built around a real operational problem.</p>
+          <h2 class="section-heading__title">Selected Work</h2>
+          <p class="section-heading__text">Seven projects that show how I work: open infrastructure, a product businesses pay for, live client platforms and domain tools built around real constraints.</p>
         </div>
 
-        <div class="project-filter" role="tablist" aria-label="Filter projects">
-          <button class="hex hex--active" data-filter="all" role="tab" aria-selected="true">All</button>
-          <button class="hex" data-filter="payments" role="tab" aria-selected="false">Payments</button>
-          <button class="hex" data-filter="health" role="tab" aria-selected="false">HealthTech</button>
-          <button class="hex" data-filter="business" role="tab" aria-selected="false">Business Systems</button>
-          <button class="hex" data-filter="security" role="tab" aria-selected="false">Security</button>
-        </div>
-
-        <!-- Flagship -->
-        <article class="flagship reveal" data-category="payments">
+        <!-- 1. Flagship: daraja-openapi -->
+        <article class="flagship reveal">
           <div class="flagship__body">
-            <p class="project__label"><i class="fa-solid fa-star" aria-hidden="true"></i> Flagship · ByteGigs Labs · Apache-2.0</p>
+            <p class="project__label"><span class="project__num">01</span> Open source · ByteGigs Labs · Apache-2.0</p>
             <h3 class="flagship__title">daraja-openapi</h3>
             <p class="flagship__pitch">
               Safaricom publishes no machine-readable description of M-PESA Daraja, so every library re-reads the docs and guesses.
@@ -275,7 +267,7 @@
               <li><strong>One spec, five SDKs:</strong> TypeScript (zero runtime deps), Python (sync + async), PHP, Kotlin and Swift.</li>
               <li><strong>Nightly contract run</strong> against the real sandbox; drift opens a <code>spec-drift</code> issue automatically. It caught Daraja returning HTTP 429 to an STK Query sent seconds after the push.</li>
               <li><strong>Safe by default:</strong> shared token refresh, Kenyan-time STK passwords, field-limit validation, and STK Push is never auto-retried, so customers never get a double prompt.</li>
-              <li><strong>CI without sandbox keys:</strong> <code>@bytegigs/daraja-mock</code> and a GitHub Action send real callbacks, with test numbers for every outcome.</li>
+              <li><strong>CI without sandbox keys:</strong> a mock and a GitHub Action send real callbacks, with test numbers for every outcome.</li>
             </ul>
             <div class="project__tags">
               <span>OpenAPI 3.1</span><span>TypeScript</span><span>Python</span><span>PHP</span><span>Kotlin</span><span>Swift</span><span>GitHub Actions</span>
@@ -283,8 +275,6 @@
             <div class="project__links">
               <a href="https://bytegigs-labs.github.io/daraja-openapi/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-book" aria-hidden="true"></i> Docs</a>
               <a href="https://github.com/ByteGigs-Labs/daraja-openapi" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              <a href="https://github.com/ByteGigs-Labs/daraja-mock-action" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">Mock Action</a>
-              <a href="https://github.com/ByteGigs-Labs/kibanda" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">Kibanda reference shop</a>
             </div>
           </div>
           <div class="flagship__visual" aria-hidden="true">
@@ -303,37 +293,120 @@
           </div>
         </article>
 
+        <!-- 2. Product banner: Duka POS -->
+        <article class="product-banner reveal" aria-labelledby="dukaTitle">
+          <div class="product-banner__copy">
+            <p class="project__label"><span class="project__num">02</span> Product · Point of sale</p>
+            <img src="images/projects/duka-logo.webp" alt="" class="product-banner__logo" width="159" height="220" loading="lazy">
+            <h3 class="product-banner__title" id="dukaTitle">Duka POS: run every branch from one till.</h3>
+            <p class="product-banner__pitch">
+              Point of sale and back office for Kenyan shops, wholesalers and restaurants. Sell, invoice, track stock
+              and see every branch's numbers, even when the internet drops.
+            </p>
+            <ul class="feature-chips">
+              <li><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> M-PESA payments</li>
+              <li><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Multi-branch</li>
+              <li><i class="fa-solid fa-receipt" aria-hidden="true"></i> KRA eTIMS</li>
+              <li><i class="fa-solid fa-barcode" aria-hidden="true"></i> Barcode sales</li>
+              <li><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i> Wholesale &amp; debtors</li>
+              <li><i class="fa-solid fa-utensils" aria-hidden="true"></i> Restaurant mode</li>
+              <li><i class="fa-solid fa-wifi" aria-hidden="true"></i> Works offline</li>
+              <li><i class="fa-solid fa-users" aria-hidden="true"></i> Payroll &amp; HR</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://wa.me/254716738500?text=Hi%20Daniel%2C%20I%27d%20like%20a%20free%20trial%20of%20Duka%20POS." target="_blank" rel="noopener noreferrer" class="btn btn--primary"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Start a free trial</a>
+              <a href="mailto:giathidaniel252@gmail.com?subject=Duka%20POS%20free%20trial" class="btn btn--secondary"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Request a demo</a>
+            </div>
+            <p class="product-banner__note">No card needed. I'll set up your shop and walk your team through it.</p>
+          </div>
+          <div class="product-banner__visual">
+            <div class="phone phone--back"><img src="images/projects/duka-sale.webp" alt="Duka POS transaction list with a paid cash sale" loading="lazy" width="525" height="525"></div>
+            <div class="phone phone--front"><img src="images/projects/duka-overview.webp" alt="Duka POS sales overview chart showing monthly totals in KSh" loading="lazy" width="525" height="525"></div>
+            <div class="phone phone--side"><img src="images/projects/duka-menu.webp" alt="Duka POS business menu with sale invoice, payment-in and credit notes" loading="lazy" width="525" height="525"></div>
+          </div>
+        </article>
+
+        <!-- 3-4. Client case studies -->
+        <p class="projects__subhead reveal">Client case studies</p>
         <div class="projects__grid">
-          <!-- Hakiki -->
-          <article class="project-card reveal" data-category="health security">
-            <div class="project-card__media"><img src="images/projects/hakiki.webp" alt="Hakiki verdict screen showing a caesarean claim flagged for missing pre-authorisation, with the fix offered" loading="lazy" width="1200" height="750"></div>
+          <article class="project-card reveal">
+            <a class="project-card__media" href="https://mzansilogistics.africa" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="images/projects/mzansi.webp" alt="" loading="lazy" width="1200" height="750">
+            </a>
             <div class="project-card__body">
-              <p class="project__label">HealthTech · ByteGigs Labs</p>
-              <h3>Hakiki Claims</h3>
-              <p>Glass-box pre-auditor for Social Health Authority claims. It tells a Kenyan hospital which SHA rule a claim would break, cites the regulation, and offers the smallest fix, before the claim is submitted.</p>
+              <p class="project__label"><span class="project__num">03</span> Client · Logistics · Kenya &amp; South Africa</p>
+              <h3>Mzansi Logistics</h3>
+              <p>Website and internal operations platform for a cross-border freight company running its own fleet from Nairobi to Johannesburg across eight countries.</p>
               <ul class="project__highlights">
-                <li>Verdicts reasoned in MeTTa / OpenCog Hyperon; the LLM only phrases explanations, behind a guard that discards anything contradicting the verdict.</li>
-                <li>Cited rules, one-click fixes and revenue-at-risk; patient IDs hashed on arrival, hash-chained audit log.</li>
+                <li>Public site with shipment tracking and a three-step quote flow, built to rank and convert.</li>
+                <li>Operations CRM for parcels, routes, fleet, finance and payroll, with SMS, M-PESA and scheduled jobs.</li>
               </ul>
-              <div class="project__tags"><span>Python</span><span>MeTTa</span><span>Hyperon</span><span>Audit log</span></div>
+              <div class="project__tags"><span>Next.js</span><span>Django REST</span><span>React</span><span>Celery</span><span>Docker</span></div>
+              <div class="project__links">
+                <a href="https://mzansilogistics.africa" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-card__media project-card__media--brand" href="https://amipalsafaris.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <div class="browser">
+                <div class="browser__bar"><span></span><span></span><span></span><em>amipalsafaris.com</em></div>
+                <div class="browser__body">
+                  <p class="browser__eyebrow">Tailor-made safaris · Kenya &amp; Tanzania</p>
+                  <p class="browser__title">Plan your safari</p>
+                  <div class="browser__row"><span>Itineraries</span><span>Packages</span><span>Quote</span><span>Pay online</span></div>
+                  <div class="browser__row browser__row--dim"><span>USD · EUR · GBP</span><span>7 languages</span></div>
+                </div>
+              </div>
+            </a>
+            <div class="project-card__body">
+              <p class="project__label"><span class="project__num">04</span> Client · Travel · Nairobi</p>
+              <h3>Amipal Safaris</h3>
+              <p>Booking-focused website for a tailor-made safari operator in Kenya and Tanzania, built to turn international visitors into paid trips.</p>
+              <ul class="project__highlights">
+                <li>Itineraries, packages, a quote-request flow and secure online payment with booking terms.</li>
+                <li>Multi-currency (USD, EUR, GBP) and seven languages, with a gallery, journal and SEO-ready pages.</li>
+              </ul>
+              <div class="project__tags"><span>Online payments</span><span>Multi-currency</span><span>i18n</span><span>SEO</span></div>
+              <div class="project__links">
+                <a href="https://amipalsafaris.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit live site</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 5-7. Engineering -->
+        <p class="projects__subhead reveal">Engineering</p>
+        <div class="projects__grid projects__grid--three">
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="images/projects/hakiki.webp" alt="Hakiki verdict screen flagging a claim with a missing pre-authorisation and offering the fix" loading="lazy" width="1200" height="750"></div>
+            <div class="project-card__body">
+              <p class="project__label"><span class="project__num">05</span> HealthTech · ByteGigs Labs</p>
+              <h3>Hakiki Claims</h3>
+              <p>Checks Social Health Authority claims before a hospital submits them, cites the rule a claim would break and offers the smallest fix.</p>
+              <ul class="project__highlights">
+                <li>Verdicts reasoned in MeTTa; an LLM only phrases explanations and can never change the decision.</li>
+                <li>Revenue-at-risk per claim, hashed patient IDs and a tamper-evident audit log.</li>
+              </ul>
+              <div class="project__tags"><span>Python</span><span>MeTTa</span><span>Audit log</span></div>
               <div class="project__links">
                 <a href="https://github.com/ByteGigs-Labs/hakiki-claims" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
               </div>
             </div>
           </article>
 
-          <!-- TibaFlow -->
-          <article class="project-card reveal" data-category="health">
-            <div class="project-card__media"><img src="images/projects/tibaflow.webp" alt="TibaFlow dashboard with stock positions and transfer recommendations across northern Kenyan clinics" loading="lazy" width="1200" height="750"></div>
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="images/projects/tibaflow.webp" alt="TibaFlow dashboard with stock positions and transfer recommendations across clinics" loading="lazy" width="1200" height="750"></div>
             <div class="project-card__body">
-              <p class="project__label">HealthTech · Code for Change 2026</p>
+              <p class="project__label"><span class="project__num">06</span> HealthTech · Code for Change 2026</p>
               <h3>TibaFlow</h3>
-              <p>Forecasts medicine stockouts weeks ahead from plain SMS reports and moves near-expiry surplus between rural clinics before it is wasted.</p>
+              <p>Forecasts medicine stockouts from plain SMS reports and moves near-expiry stock between rural clinics before it is wasted.</p>
               <ul class="project__highlights">
-                <li>Pharmacists report from any feature phone with a strict allow-list SMS grammar (<code>DSP 4821 TLD 3</code>).</li>
-                <li>EWMA forecasting and an expiry-aware transfer planner; PBKDF2 PINs, lockout and a hash-pinned CSP.</li>
+                <li>Feature-phone SMS reporting, demand forecasting and an expiry-aware transfer planner.</li>
+                <li>PBKDF2 PINs with lockout, replay protection and a hash-pinned CSP; 44 tests.</li>
               </ul>
-              <div class="project__tags"><span>JavaScript</span><span>Event sourcing</span><span>esbuild</span><span>SDG 3</span></div>
+              <div class="project__tags"><span>JavaScript</span><span>Event sourcing</span><span>SMS</span></div>
               <div class="project__links">
                 <a href="https://bytegigs-labs.github.io/TibaFlow/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
                 <a href="https://github.com/ByteGigs-Labs/TibaFlow" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
@@ -341,156 +414,34 @@
             </div>
           </article>
 
-          <!-- Duka POS -->
-          <article class="project-card reveal" data-category="business payments">
-            <div class="project-card__media"><img src="images/projects/dukapos.webp" alt="Collage of Duka POS screens: sales, inventory and reports" loading="lazy" width="1200" height="750"></div>
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="images/projects/shoestore.webp" alt="ShoeStore storefront home page with hero carousel and product rows" loading="lazy" width="1200" height="750"></div>
             <div class="project-card__body">
-              <p class="project__label">Business Systems · Retail &amp; Wholesale</p>
-              <h3>Duka POS</h3>
-              <p>Multi-branch point of sale and back office for Kenyan retailers, wholesalers and restaurants, built to keep selling when the internet drops.</p>
+              <p class="project__label"><span class="project__num">07</span> E-commerce · Selected by XERJ</p>
+              <h3>ShoeStore</h3>
+              <p>Full-stack store with search, reviews, cart, Stripe and PayPal checkout and an admin dashboard. Its security-hardening work was selected for the XERJ Corpus Hub, a library AI coding agents learn from.</p>
               <ul class="project__highlights">
-                <li>Retail, wholesale (split-unit billing, debtors, creditors), restaurant orders and shifts, payroll and HR in one platform.</li>
-                <li>Offline-first PWA; row-locked stock ledger, idempotent payments, KRA eTIMS and 120+ test files.</li>
+                <li>Server-side pricing and atomic stock reservation, so totals can't be tampered with and checkouts can't oversell.</li>
+                <li>Lockout, rate limits, instant token revocation, NoSQL-injection guards, CSP and HSTS.</li>
               </ul>
-              <div class="project__tags"><span>Next.js 16</span><span>Express 5</span><span>PostgreSQL</span><span>Drizzle</span><span>PWA</span></div>
+              <div class="project__tags"><span>React 19</span><span>Express 5</span><span>MongoDB</span><span>Stripe</span></div>
               <div class="project__links">
-                <a href="https://github.com/Giathi-Daniel/Duka-POS" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Mzansi -->
-          <article class="project-card reveal" data-category="business">
-            <div class="project-card__media project-card__media--diagram" aria-hidden="true">
-              <div class="arch">
-                <div class="arch__row"><span class="arch__node arch__node--hi">React 18 · Vite</span></div>
-                <div class="arch__arrow"></div>
-                <div class="arch__row"><span class="arch__node arch__node--hi">Django REST API · JWT</span></div>
-                <div class="arch__arrow"></div>
-                <div class="arch__row">
-                  <span class="arch__node">MySQL 8</span><span class="arch__node">Redis</span><span class="arch__node">Celery + Beat</span>
-                </div>
-                <div class="arch__row arch__row--small">
-                  <span>parcels</span><span>routes</span><span>fleet</span><span>finance</span><span>payroll</span><span>HR</span>
-                </div>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <p class="project__label">Business Systems · Logistics CRM</p>
-              <h3>Mzansi Logistics CRM</h3>
-              <p>Operations platform for a courier and logistics business: parcels, routes, vehicles, people, commissions, finance and customer support in one system.</p>
-              <ul class="project__highlights">
-                <li>Django REST backend split into domain apps (parcels, route and vehicle management, finance, payroll, HR).</li>
-                <li>Celery jobs for SMS and email, M-PESA payments, Docker and auto-deploy on every push.</li>
-              </ul>
-              <div class="project__tags"><span>Django 5</span><span>React</span><span>MySQL</span><span>Celery</span><span>Docker</span></div>
-              <div class="project__links">
-                <a href="https://github.com/Giathi-Daniel/mzansi-logistics" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- FleetTracker -->
-          <article class="project-card reveal" data-category="business">
-            <div class="project-card__media"><img src="images/projects/fleettracker.webp" alt="FleetTracker overview dashboard with vehicles, fuel and alerts" loading="lazy" width="1200" height="750"></div>
-            <div class="project-card__body">
-              <p class="project__label">Business Systems · Telematics</p>
-              <h3>FleetTracker</h3>
-              <p>Fleet telematics platform that turns vehicle sensor data into mileage, fuel, maintenance and potential-theft alerts for multi-company operators.</p>
-              <ul class="project__highlights">
-                <li>Sensor ingestion API for position, RPM, roll, pitch and fuel readings, with monthly mileage roll-ups.</li>
-                <li>Theft alerts, maintenance and fuel tracking; modernised to Laravel 10 / PHP 8.3 with Docker and Redis queues.</li>
-              </ul>
-              <div class="project__tags"><span>Laravel 10</span><span>PHP 8.3</span><span>Redis</span><span>Docker</span><span>DomPDF</span></div>
-              <div class="project__links">
-                <a href="https://github.com/Giathi-Daniel/fleettracker" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Kweli -->
-          <article class="project-card reveal" data-category="payments">
-            <div class="project-card__media"><img src="images/projects/kweli.webp" alt="Kweli proof ledger listing PayPal payments with pass, warning and fail badges for seven proof checks" loading="lazy" width="1200" height="750"></div>
-            <div class="project-card__body">
-              <p class="project__label">Payments · ByteGigs Labs</p>
-              <h3>Kweli</h3>
-              <p>AI agent that gives freelancers a verifiable paper trail for every PayPal payment, so a compliance review is answered in one click instead of a frozen balance.</p>
-              <ul class="project__highlights">
-                <li>Drafts an engagement agreement from a WhatsApp or email thread; the client accepts it by link, timestamped.</li>
-                <li>Creates real PayPal invoices (Invoicing v2) tied to agreements; webhooks close the proof chain.</li>
-              </ul>
-              <div class="project__tags"><span>Python</span><span>PayPal APIs</span><span>AI agents</span></div>
-              <div class="project__links">
-                <a href="https://kweli-web.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
-                <a href="https://github.com/ByteGigs-Labs/kweli" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-        <p class="projects__subhead reveal">More open-source tools</p>
-        <div class="projects__grid projects__grid--compact">
-          <!-- Ngoja -->
-          <article class="project-card project-card--compact reveal" data-category="security">
-            <div class="project-card__body">
-              <p class="project__label">Security · ByteGigs Labs</p>
-              <h3>Ngoja</h3>
-              <p>Scam-message checker for M-PESA users. Paste an SMS, WhatsApp or email and see the exact words that look like fraud, each explained in plain language.</p>
-              <ul class="project__highlights">
-                <li>English, Swahili and Sheng patterns; flags fake M-PESA receipts sent from personal numbers.</li>
-                <li>Unmasks look-alike links without opening them; runs fully on-device and offline, so nothing pasted is sent or stored.</li>
-              </ul>
-              <div class="project__tags"><span>TypeScript</span><span>PWA</span><span>Privacy by design</span></div>
-              <div class="project__links">
-                <a href="https://ngoja.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live</a>
-                <a href="https://github.com/ByteGigs-Labs/Ngoja" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Kibanda -->
-          <article class="project-card project-card--compact reveal" data-category="payments security">
-            <div class="project-card__body">
-              <p class="project__label">Payments · Reference app</p>
-              <h3>Kibanda</h3>
-              <p>A sample Node.js shop showing how to take M-PESA STK Push payments safely, built only from the public SDK and docs.</p>
-              <ul class="project__highlights">
-                <li>Forged "paid" callbacks change nothing: every callback is confirmed by STK Query (tested in CI).</li>
-                <li>Server-side pricing, secret callback URL checked in constant time, per-IP checkout rate limits.</li>
-              </ul>
-              <div class="project__tags"><span>Node.js</span><span>Daraja mock</span><span>CI</span></div>
-              <div class="project__links">
-                <a href="https://github.com/ByteGigs-Labs/kibanda" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- DevShield -->
-          <article class="project-card project-card--compact reveal" data-category="security">
-            <div class="project-card__body">
-              <p class="project__label">Security · Open-source CLI</p>
-              <h3>DevShield CLI</h3>
-              <p>Scans web projects for exposed secrets, debug mode, weak CORS, missing headers, JWT and cookie issues, plus Docker and CI misconfigurations.</p>
-              <ul class="project__highlights">
-                <li>Plugin-based rule engine covering Laravel, Node.js, React, Next.js, Express and Docker.</li>
-                <li>Multi-format reports for pipelines and safe auto-fixes for supported rules.</li>
-              </ul>
-              <div class="project__tags"><span>Python 3.11</span><span>CLI</span><span>OWASP</span></div>
-              <div class="project__links">
-                <a href="https://github.com/ByteGigs-Labs/DevShield-CLI" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+                <a href="https://hub.xerj.org/contributors/Giathi-Daniel" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm"><i class="fa-solid fa-award" aria-hidden="true"></i> XERJ</a>
+                <a href="https://github.com/Giathi-Daniel/ShoeStore" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--sm"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
               </div>
             </div>
           </article>
         </div>
 
-        <div class="earlier reveal">
-          <p class="earlier__title">Earlier work</p>
-          <ul>
-            <li><a href="https://github.com/Giathi-Daniel/AI-Travel-Agent" target="_blank" rel="noopener noreferrer">TravelAI</a> <span>React itinerary planner with live weather and AI imagery</span></li>
-            <li><a href="https://github.com/Giathi-Daniel/RecipeAI---Snap-Scan-Cook" target="_blank" rel="noopener noreferrer">RecipeAI</a> <span>Next.js recipe extraction from photos and text</span></li>
-            <li><a href="https://github.com/Giathi-Daniel/popchoice-cinema-quest" target="_blank" rel="noopener noreferrer">PopChoice</a> <span>Movie picks with Supabase vector search</span></li>
-          </ul>
+        <div class="also reveal">
+          <p class="also__title">Also delivered</p>
+          <p class="also__list">
+            <a href="https://cogmersusa.org" target="_blank" rel="noopener noreferrer">COGMERs USA</a> church website ·
+            <a href="https://ngoja.vercel.app/" target="_blank" rel="noopener noreferrer">Ngoja</a> scam-message checker ·
+            <a href="https://kweli-web.onrender.com" target="_blank" rel="noopener noreferrer">Kweli</a> PayPal proof agent ·
+            FleetTracker telematics ·
+            <a href="https://github.com/ByteGigs-Labs" target="_blank" rel="noopener noreferrer">more on ByteGigs Labs</a>
+          </p>
         </div>
       </div>
     </section>
@@ -514,6 +465,7 @@
               <ul class="timeline-highlights">
                 <li>Authored the verified Daraja OpenAPI 3.1 spec, five SDKs, a callback-sending mock and a GitHub Action for keyless CI.</li>
                 <li>Built Hakiki, a MeTTa-based SHA claims pre-auditor with cited rules, counterfactual fixes and a tamper-evident audit log.</li>
+                <li>Delivered client platforms for Mzansi Logistics, Amipal Safaris and COGMERs USA.</li>
                 <li>Shipped TibaFlow (Code for Change 2026), Kweli, Ngoja and DevShield CLI.</li>
               </ul>
               <div class="timeline-tags"><span>TypeScript</span><span>Python</span><span>OpenAPI</span><span>GitHub Actions</span></div>
@@ -524,12 +476,12 @@
             <span class="timeline-dot" aria-hidden="true"></span>
             <div class="timeline-content">
               <p class="timeline-date">2025 — Present</p>
-              <h3 class="timeline-title">Full-Stack Engineer</h3>
-              <p class="timeline-org">Independent · Client systems</p>
-              <p class="timeline-description">Designing, building and running business platforms for operators across retail, logistics and transport.</p>
+              <h3 class="timeline-title">Founder &amp; Full-Stack Engineer, Duka POS</h3>
+              <p class="timeline-org">Independent · Product and client systems</p>
+              <p class="timeline-description">Building and selling a POS product to Kenyan businesses, and taking on selected client systems.</p>
               <ul class="timeline-highlights">
-                <li>Duka POS: multi-branch retail, wholesale and restaurant POS with offline sync, eTIMS and payroll.</li>
-                <li>Mzansi Logistics: Django + React CRM with Celery jobs, SMS, M-PESA and automated deployment.</li>
+                <li>Duka POS: multi-branch retail, wholesale and restaurant POS with offline sync, M-PESA, eTIMS and payroll.</li>
+                <li>Mzansi Logistics: public website plus a Django and React operations CRM with automated deployment.</li>
                 <li>FleetTracker: modernised a Laravel telematics platform to Laravel 10 / PHP 8.3 with Docker.</li>
               </ul>
               <div class="timeline-tags"><span>Next.js</span><span>Express</span><span>Django</span><span>Laravel</span><span>Docker</span></div>
@@ -691,6 +643,6 @@
   <a href="https://wa.me/254716738500" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 
 
-  <script src="script.js?v=2" defer></script>
+  <script src="script.js?v=3" defer></script>
 </body>
 </html>
