@@ -1,6 +1,6 @@
 # Daniel Giathi — Portfolio
 
-![preview](./images/preview.png)
+![preview](./images/og-image.png)
 
 **Live:** https://giathi-daniel.github.io/My_Portfolio/
 
