@@ -2,7 +2,7 @@
 
 ![preview](./images/preview.png)
 
-**Live:** https://daniel-giathi.vercel.app/
+**Live:** https://giathi-daniel.github.io/My_Portfolio/
 
 Static, dependency-free portfolio (HTML, CSS, vanilla JS). No third-party scripts; strict CSP and security headers are set in `vercel.json`.
 
