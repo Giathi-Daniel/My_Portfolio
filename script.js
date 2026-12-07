@@ -57,22 +57,27 @@
   }
 
   // ----- Project filter -----
-  const filterBtns = document.querySelectorAll(".project-filter .hex");
-  const projects = document.querySelectorAll("[data-category]");
+  const filterBtns = document.querySelectorAll(".project-filter .chip");
+  const projects = document.querySelectorAll("#projects [data-category]");
+  const groups = document.querySelectorAll("#projects .project-group");
 
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const filter = btn.dataset.filter;
       filterBtns.forEach((b) => {
         const active = b === btn;
-        b.classList.toggle("hex--active", active);
-        b.setAttribute("aria-selected", String(active));
+        b.classList.toggle("chip--active", active);
+        b.setAttribute("aria-pressed", String(active));
       });
       projects.forEach((card) => {
-        const cats = card.dataset.category.split(" ");
-        const show = filter === "all" || cats.includes(filter);
+        const show = filter === "all" || card.dataset.category.split(" ").includes(filter);
         card.classList.toggle("is-hidden", !show);
         if (show) card.classList.add("is-visible");
+      });
+      groups.forEach((g) => {
+        const any = g.querySelector("[data-category]:not(.is-hidden)");
+        g.classList.toggle("is-hidden", !any);
+        g.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
       });
     });
   });

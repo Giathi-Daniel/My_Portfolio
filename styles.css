@@ -289,6 +289,15 @@ code { font-family: var(--font-mono); font-size: 0.92em; color: var(--accent-str
 
 
 
+.project-filter { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: -16px 0 40px; }
+.chip {
+  font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; letter-spacing: 0.06em;
+  padding: 8px 18px; border-radius: 999px; border: 1px solid var(--border); background: transparent;
+  color: var(--text-muted); cursor: pointer; transition: all 0.2s ease;
+}
+.chip:hover { color: var(--text-primary); border-color: var(--accent-line); }
+.chip--active { color: #04120b; background: var(--accent); border-color: var(--accent); }
+.is-hidden { display: none !important; }
 .project__num { display: inline-block; margin-right: 8px; padding: 1px 7px; border-radius: 5px; background: var(--accent-soft); color: var(--accent-strong); }
 .projects__grid--three { grid-template-columns: repeat(3, 1fr); }
 .projects__grid--three .project-card__body h3 { font-size: 1.4rem; }
